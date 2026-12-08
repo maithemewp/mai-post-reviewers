@@ -16,3 +16,6 @@
 
 # deployable-guard's generated pre-commit hook (dev-only; regenerated on install).
 .githooks/
+
+# mai-sites deploy config (per machine).
+mai-sites.json
