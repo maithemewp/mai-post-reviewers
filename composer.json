@@ -9,7 +9,9 @@
         }
     ],
     "require-dev": {
-        "bizbudding/deployable-guard": "^1"
+        "bizbudding/deployable-guard": "^1",
+        "phpstan/phpstan": "^2.4",
+        "php-stubs/wordpress-stubs": "^7.1"
     },
     "scripts": {
         "install-git-hooks": [
@@ -20,6 +22,12 @@
         ],
         "post-update-cmd": [
             "@install-git-hooks"
-        ]
+        ],
+        "stan": "phpstan analyse --memory-limit=1G"
+    },
+    "config": {
+        "platform": {
+            "php": "8.1"
+        }
     }
 }
