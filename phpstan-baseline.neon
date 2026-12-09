@@ -1,0 +1,109 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Constant MAI_POST_REVIEWERS_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/display.php
+
+		-
+			message: '#^Argument of an invalid type WP_Terms\|true supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 2
+			path: includes/functions.php
+
+		-
+			message: '#^Call to function is_wp_error\(\) with array\{\}\|false will always evaluate to false\.$#'
+			identifier: function.impossibleType
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function genesis_markup not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function maipr_display_post_reviewers\(\) has invalid return type HTML\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function maipr_get_post_reviewer_image_size\(\) has invalid return type HTML\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function maipr_get_post_reviewer_images\(\) has invalid return type HTML\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function maipr_get_post_reviewer_images\(\) never returns HTML so it can be removed from the return type\.$#'
+			identifier: return.unusedType
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function maipr_get_post_reviewer_names\(\) has invalid return type HTML\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function maipr_get_post_reviewer_names\(\) never returns HTML so it can be removed from the return type\.$#'
+			identifier: return.unusedType
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function maipr_get_post_reviewer_terms\(\) has invalid return type WP_Terms\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function maipr_get_post_reviewer_text\(\) has invalid return type HTML\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function maipr_get_post_reviewer_text\(\) never returns HTML so it can be removed from the return type\.$#'
+			identifier: return.unusedType
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function maipr_get_post_reviewers_html\(\) has invalid return type HTML\.$#'
+			identifier: class.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Result of \|\| is always true\.$#'
+			identifier: booleanOr.alwaysTrue
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Constant MAI_POST_REVIEWERS_INCLUDES_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-post-reviewers.php
+
+		-
+			message: '#^Parameter \#3 \$args of function register_taxonomy expects array\{labels\?\: array\<string\>, description\?\: string, public\?\: bool, publicly_queryable\?\: bool, hierarchical\?\: bool, show_ui\?\: bool, show_in_menu\?\: bool, show_in_nav_menus\?\: bool, \.\.\.\}, array\{hierarchical\: true, labels\: array\{name\: string, singular_name\: string, menu_name\: string, all_items\: string, parent_item\: string, parent_item_colon\: string, new_item_name\: string, add_new_item\: string, \.\.\.\}, meta_box_cb\: null, public\: true, show_admin_column\: true, show_in_nav_menus\: true, show_in_rest\: true, show_tagcloud\: true, \.\.\.\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: mai-post-reviewers.php
+
+		-
+			message: '#^Static property Mai_Post_Reviewers\:\:\$instance \(Mai_Post_Reviewers\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-post-reviewers.php
