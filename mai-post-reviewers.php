@@ -6,6 +6,7 @@
  * Description:     Mark a post as "Reviewed by" one or more people.
  * Version:         0.1.3
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          Mike Hemberger
  * Author URI:      https://maitheme.com
