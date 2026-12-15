@@ -16,7 +16,6 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-post-reviewers` prints only the plugin name.
 - `composer install && composer stan` reports no errors.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 - No test suite. No Herd site symlinks this plugin.
