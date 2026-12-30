@@ -18,6 +18,16 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 // Must be at the top of the file.
 use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.1',
+		'Mai Post Reviewers'
+	)
+) {
+	return;
+}
+
 /**
  * Main Mai_Post_Reviewers Class.
  *
