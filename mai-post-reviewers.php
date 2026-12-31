@@ -4,7 +4,7 @@
  * Plugin Name:     Mai Post Reviewers
  * Plugin URI:      https://maitheme.com
  * Description:     Mark a post as "Reviewed by" one or more people.
- * Version:         0.1.3
+ * Version:         0.1.4
  * Requires PHP:    8.1
  * Tested up to:    7.2
  *
@@ -103,7 +103,7 @@ final class Mai_Post_Reviewers {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_POST_REVIEWERS_VERSION' ) ) {
-			define( 'MAI_POST_REVIEWERS_VERSION', '0.1.3' );
+			define( 'MAI_POST_REVIEWERS_VERSION', '0.1.4' );
 		}
 
 		// Plugin Folder Path.
