@@ -1,13 +1,12 @@
 # State
-Updated: 2026-12-08 by Claude (Opus 5.5)
+Updated: 2026-12-31 by Claude (Opus 5.6)
 
 ## Now
 
-0.1.2 is released (PUC 6.0). `develop` carries the fleet "current and consistent" pass: PHPStan at level 5 with a day-one baseline (19 errors), `config.platform.php` pinned to `Requires PHP` 8.1, a prod-only `vendor/composer/installed.json`, the fleet exclusion list in `.distignore` and `.gitattributes`, and `mai-sites.json` gitignored.
+0.1.4 is released (tag on `master`): the PHP guard, which turns the plugin off with a Dashboard notice on PHP older than 8.1 instead of a fatal. In place from earlier releases: PHPStan at level 5 with a day-one baseline (19 errors), `config.platform.php` pinned to `Requires PHP` 8.1, a prod-only `vendor/composer/installed.json`, the fleet exclusion list in `.distignore` and `.gitattributes`, and `mai-sites.json` gitignored.
 
 ## Next
 
-- Patch re-release with the new exclusions (fleet plan decision 4B), when Mike approves it.
 - The baseline is mostly docblocks naming `HTML` and `WP_Terms` as return types, which are not PHP types. Fixing them to `string` and `WP_Term[]|false|WP_Error` clears most of it.
 
 ## Blocked / waiting on
@@ -16,7 +15,6 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-post-reviewers` prints only the plugin name.
 - `composer install && composer stan` reports no errors.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 - No test suite. No Herd site symlinks this plugin.
